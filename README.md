@@ -2,19 +2,26 @@
 
 **Software Developer · Frontend & Mobile**
 
+Interfaces cuidadas, intuitivas y accesibles.
+
 Desarrolladora de software con 2,5 años de experiencia profesional en Android, en una aplicación e-commerce en producción para Oysho / Grupo Inditex.
 
-Actualmente amplío mis competencias en desarrollo web mediante formación y proyectos, con especial interés en el desarrollo de interfaces y aplicaciones web y móviles cuidadas, intuitivas y accesibles.
+Titulada en DAM y cursando DAW, ahora me enfoco en Frontend web y móvil: trabajo con JavaScript, HTML y CSS y me estoy formando en React y TypeScript.
 
 ## Stack técnico
 
-**Frontend web:** JavaScript · HTML5 · CSS3 · Responsive Web Design · Accesibilidad web
+**Frontend web:** JavaScript · HTML5 · CSS3 · Bootstrap · Responsive Web Design · Accesibilidad web
 
 **Mobile:** Android · Kotlin · Java · XML · Android SDK
 
-**Desarrollo y entrega:** Git · GitHub · GitHub Actions · APIs REST · Vercel
+**Herramientas e integración:** Git · GitHub · GitHub Actions · Vercel · APIs REST · Jira · Agile/Scrum
 
-**En aprendizaje:** React · TypeScript
+**Aprendizaje actual:** React · TypeScript
+
+## Formación
+
+- Técnico Superior en Desarrollo de Aplicaciones Web (DAW) · UNIR FP · 2026 – actualidad
+- Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM) · FESAC Formación y Estudios Sagrados Corazones · 2020 – 2022
 
 ## Proyectos destacados
 
@@ -32,4 +39,4 @@ Sitio web en producción desarrollado y mantenido con HTML, CSS y JavaScript, co
 
 ## Enlaces
 
-[Portfolio](https://mercedescuesta.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/mcuestasoto)
+[Portfolio](https://mercedescuesta.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/mcuestasoto) · [Email](mailto:mcuestasoto@gmail.com)
