@@ -6,9 +6,9 @@ Interfaces cuidadas, intuitivas y accesibles.
 
 Desarrolladora de software con 2,5 años de experiencia profesional en Android. Actualmente me enfoco en Frontend web y móvil, trabajando con JavaScript, HTML y CSS y aprendiendo React y TypeScript mientras curso el ciclo de DAW.
 
-Mi experiencia profesional me aporta una base sólida en desarrollo de interfaces, integración con APIs REST, Git y trabajo en equipos Agile/Scrum.
+Actualmente amplío mis competencias en desarrollo web mediante formación y proyectos, con especial interés en el desarrollo de interfaces y aplicaciones web y móviles cuidadas, intuitivas y accesibles.
 
-## Stack actual
+## Stack técnico
 
 **Frontend web:** JavaScript · HTML5 · CSS3 · Bootstrap · Responsive Web Design · Accesibilidad web
 
@@ -22,6 +22,8 @@ Mi experiencia profesional me aporta una base sólida en desarrollo de interface
 
 - Técnico Superior en Desarrollo de Aplicaciones Web (DAW) · UNIR FP · 2026 – actualidad
 - Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM) · FESAC Formación y Estudios Sagrados Corazones · 2020 – 2022
+
+**En aprendizaje:** React · TypeScript
 
 ## Proyectos destacados
 
