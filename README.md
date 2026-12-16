@@ -27,13 +27,13 @@ Titulada en DAM y cursando DAW, ahora me enfoco en Frontend web y móvil: trabaj
 
 ### [Portfolio personal](https://mercedescuesta.vercel.app/)
 
-Portfolio desarrollado desde cero con HTML, CSS y JavaScript, con diseño responsive, accesibilidad, SEO técnico, validación automática con GitHub Actions y despliegue en Vercel.
+Portfolio desarrollado desde cero con HTML, CSS y JavaScript propios, sin frameworks. Navegación accesible con teclado, modo oscuro, versión en inglés, revisión automática del código con GitHub Actions y despliegue en Vercel.
 
 [Ver código](https://github.com/mcuestasoto/portfolio)
 
 ### [Web profesional · Dietética](https://mercedes-cuesta-dietista.vercel.app/)
 
-Sitio web en producción desarrollado y mantenido con HTML, CSS y JavaScript, con componentes interactivos, accesibilidad, SEO técnico, optimización de recursos y cabeceras de seguridad.
+Web en producción para mi actividad como dietista online, con HTML, CSS y JavaScript. Cabecera y pie compartidos cargados con JavaScript, carrusel y preguntas frecuentes accesibles con teclado, y cabeceras de seguridad configuradas en Vercel.
 
 [Ver código](https://github.com/mcuestasoto/mercedes-cuesta-dietista)
 
