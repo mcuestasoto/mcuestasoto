@@ -23,8 +23,6 @@ Titulada en DAM y cursando DAW, ahora me enfoco en Frontend web y móvil: trabaj
 - Técnico Superior en Desarrollo de Aplicaciones Web (DAW) · UNIR FP · 2026 – actualidad
 - Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM) · FESAC Formación y Estudios Sagrados Corazones · 2020 – 2022
 
-**En aprendizaje:** React · TypeScript
-
 ## Proyectos destacados
 
 ### [Portfolio personal](https://mercedescuesta.vercel.app/)
