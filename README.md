@@ -8,8 +8,6 @@ Desarrolladora de software con 2,5 años de experiencia profesional en Android, 
 
 Titulada en DAM y cursando DAW, ahora me enfoco en Frontend web y móvil: trabajo con JavaScript, HTML y CSS y me estoy formando en React y TypeScript.
 
-Actualmente amplío mis competencias en desarrollo web mediante formación y proyectos, con especial interés en el desarrollo de interfaces y aplicaciones web y móviles cuidadas, intuitivas y accesibles.
-
 ## Stack técnico
 
 **Frontend web:** JavaScript · HTML5 · CSS3 · Bootstrap · Responsive Web Design · Accesibilidad web
