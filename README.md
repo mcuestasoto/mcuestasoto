@@ -8,9 +8,16 @@ Mi experiencia profesional me aporta una base sólida en desarrollo de interface
 
 ## Stack actual
 
-**Frontend:** JavaScript · HTML5 · CSS3 · Responsive Web Design · Accesibilidad web
+**Frontend:** JavaScript · HTML5 · CSS3 · Bootstrap · Responsive Web Design · Accesibilidad web
 
 **Desarrollo y entrega:** Git · GitHub · GitHub Actions · APIs REST · Vercel
+
+**En aprendizaje:** React · TypeScript
+
+## Formación
+
+- Técnico Superior en Desarrollo de Aplicaciones Web (DAW) · UNIR FP · 2026 – actualidad
+- Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM) · 2020 – 2022
 
 ## Proyectos destacados
 
@@ -28,4 +35,4 @@ Sitio web en producción desarrollado y mantenido con HTML, CSS y JavaScript, co
 
 ## Enlaces
 
-[Portfolio](https://mercedescuesta.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/mcuestasoto)
+[Portfolio](https://mercedescuesta.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/mcuestasoto) · [Email](mailto:mcuestasoto@gmail.com)
