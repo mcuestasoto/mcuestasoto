@@ -4,7 +4,9 @@
 
 Interfaces cuidadas, intuitivas y accesibles.
 
-Desarrolladora de software con 2,5 años de experiencia profesional en Android. Actualmente me enfoco en Frontend web y móvil, trabajando con JavaScript, HTML y CSS y aprendiendo React y TypeScript mientras curso el ciclo de DAW.
+Desarrolladora de software con 2,5 años de experiencia profesional en Android, en una aplicación e-commerce en producción para Oysho / Grupo Inditex.
+
+Titulada en DAM y cursando DAW, ahora me enfoco en Frontend web y móvil: trabajo con JavaScript, HTML y CSS y me estoy formando en React y TypeScript.
 
 Actualmente amplío mis competencias en desarrollo web mediante formación y proyectos, con especial interés en el desarrollo de interfaces y aplicaciones web y móviles cuidadas, intuitivas y accesibles.
 
