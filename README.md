@@ -10,16 +10,18 @@ Mi experiencia profesional me aporta una base sólida en desarrollo de interface
 
 ## Stack actual
 
-**Frontend:** JavaScript · HTML5 · CSS3 · Bootstrap · Diseño responsive · Accesibilidad web
+**Frontend web:** JavaScript · HTML5 · CSS3 · Bootstrap · Responsive Web Design · Accesibilidad web
 
-**Desarrollo y entrega:** Git · GitHub · GitHub Actions · APIs REST · Vercel
+**Mobile:** Android · Kotlin · Java · XML · Android SDK
 
-**En aprendizaje:** React · TypeScript
+**Herramientas e integración:** Git · GitHub · GitHub Actions · Vercel · APIs REST · Jira · Agile/Scrum
+
+**Aprendizaje actual:** React · TypeScript
 
 ## Formación
 
 - Técnico Superior en Desarrollo de Aplicaciones Web (DAW) · UNIR FP · 2026 – actualidad
-- Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM) · 2020 – 2022
+- Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM) · FESAC Formación y Estudios Sagrados Corazones · 2020 – 2022
 
 ## Proyectos destacados
 
