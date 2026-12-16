@@ -1,14 +1,16 @@
 # Hola, soy Mercedes Cuesta 👋🏻
 
-**Software Developer · Frontend**
+**Software Developer · Frontend & Mobile**
 
-Desarrolladora de software con 2,5 años de experiencia profesional en Android. Actualmente oriento mi perfil hacia Frontend web, trabajando con JavaScript, HTML y CSS y ampliando mi stack hacia React y TypeScript.
+Interfaces cuidadas, intuitivas y accesibles.
+
+Desarrolladora de software con 2,5 años de experiencia profesional en Android. Actualmente me enfoco en Frontend web y móvil, trabajando con JavaScript, HTML y CSS y aprendiendo React y TypeScript mientras curso el ciclo de DAW.
 
 Mi experiencia profesional me aporta una base sólida en desarrollo de interfaces, integración con APIs REST, Git y trabajo en equipos Agile/Scrum.
 
 ## Stack actual
 
-**Frontend:** JavaScript · HTML5 · CSS3 · Bootstrap · Responsive Web Design · Accesibilidad web
+**Frontend:** JavaScript · HTML5 · CSS3 · Bootstrap · Diseño responsive · Accesibilidad web
 
 **Desarrollo y entrega:** Git · GitHub · GitHub Actions · APIs REST · Vercel
 
