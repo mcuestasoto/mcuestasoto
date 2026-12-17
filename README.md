@@ -14,7 +14,9 @@ Titulada en DAM y cursando DAW, ahora me enfoco en Frontend web y móvil: trabaj
 
 **Mobile:** Android · Kotlin · Java · XML · Android SDK
 
-**Herramientas e integración:** Git · GitHub · GitHub Actions · Vercel · APIs REST · Jira · Agile/Scrum
+**Datos e integración:** APIs REST · SQL (MySQL, SQLite)
+
+**Herramientas:** Git · GitHub · GitHub Actions · Vercel · Jira · Agile/Scrum
 
 **Aprendizaje actual:** React · TypeScript
 
